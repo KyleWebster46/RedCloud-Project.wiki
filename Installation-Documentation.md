@@ -20,3 +20,26 @@ It is important that we do this step because by default the AWS server only allo
 
 After the rules have been set you can go back to your EC2 dashboard and instances page. Up at the top there is a "connect" option that will give you the correct ssh command to connect to your instance. Copy this command and open up your terminal.
 
+### Step 2 Connecting to Your EC2 Instance
+Once you have your instance up and running navigate to your terminal and go to the directory in which you have stored your RSA keys that you generated earlier. In my case, its in my downloads directory.
+
+You may find it necessary to run the "chmod 400 *name of your key pair here*" command. All of the necessary commands you may need to connect to your instance can be found under the "SSH client" option in the "connect tab" as shown:
+<img width="889" alt="Screen Shot 2022-10-12 at 7 30 49 PM" src="https://user-images.githubusercontent.com/70776319/195466319-266547db-9982-444f-bafb-bb13e08d49a8.png">
+Then simply run the ssh command in the same directory that you have your keys stored in to connect to the instance.
+
+Once you have connected to your instance it should look something like this:
+<img width="587" alt="Screen Shot 2022-10-12 at 7 32 55 PM" src="https://user-images.githubusercontent.com/70776319/195466509-6f3a90d2-5931-4334-9a28-871319333d3c.png">
+
+### Step Three Installing RedCloud
+To make things a little easier, I like to elevate to root to ensure that everything installs correctly and smoothly. Run the sudo -i command.
+
+Once you have elevated to root, use the git command to clone the RedCloud repository as shown:
+<img width="569" alt="Screen Shot 2022-10-12 at 7 35 18 PM" src="https://user-images.githubusercontent.com/70776319/195466793-1cc4821a-26b2-4bb8-97c1-807eedc8ef54.png">
+Command you can copy and paste for the sake of ease: git clone https://github.com/khast3x/redcloud.git
+Once everything finishes running, you will notice a new directory has been created on your instance called "redcloud". cd into this directory.
+Now all you need to do is run the python script located within this directory. Depending on your version of python the command may be a little different, however assuming you are following along the command is "python3 redclound.py". A menu will pop up, select option 1 "Install on local machine". This will cause the python script to run automatically. By default, all you need to do is let the script run, as redcloud searches your environment for docker and docker-compse automatically. If it does not find them, it will prompt you to install them. All you need to do is select "y" for both options and the python script will install everything for you.
+
+After the script stops running it should look like this:
+<img width="571" alt="Screen Shot 2022-10-12 at 7 42 02 PM" src="https://user-images.githubusercontent.com/70776319/195467489-8c012d35-5d95-439b-b0c4-82c25f9bf219.png">
+
+Navigate to the portainer link to enter the portainer UI redcloud uses.
