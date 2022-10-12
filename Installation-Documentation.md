@@ -35,6 +35,7 @@ To make things a little easier, I like to elevate to root to ensure that everyth
 
 Once you have elevated to root, use the git command to clone the RedCloud repository as shown:
 <img width="569" alt="Screen Shot 2022-10-12 at 7 35 18 PM" src="https://user-images.githubusercontent.com/70776319/195466793-1cc4821a-26b2-4bb8-97c1-807eedc8ef54.png">
+
 Command you can copy and paste for the sake of ease: git clone https://github.com/khast3x/redcloud.git
 Once everything finishes running, you will notice a new directory has been created on your instance called "redcloud". cd into this directory.
 Now all you need to do is run the python script located within this directory. Depending on your version of python the command may be a little different, however assuming you are following along the command is "python3 redclound.py". A menu will pop up, select option 1 "Install on local machine". This will cause the python script to run automatically. By default, all you need to do is let the script run, as redcloud searches your environment for docker and docker-compse automatically. If it does not find them, it will prompt you to install them. All you need to do is select "y" for both options and the python script will install everything for you.
