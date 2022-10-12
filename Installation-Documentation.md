@@ -43,4 +43,4 @@ Now all you need to do is run the python script located within this directory. D
 After the script stops running it should look like this:
 <img width="571" alt="Screen Shot 2022-10-12 at 7 42 02 PM" src="https://user-images.githubusercontent.com/70776319/195467489-8c012d35-5d95-439b-b0c4-82c25f9bf219.png">
 
-Navigate to the portainer link to enter the portainer UI redcloud uses.
+Navigate to the portainer link to enter the portainer UI redcloud uses. Your first time will prompt you to enter a root password. Once you have set your password, you are good to go! Enjoy exploring RedCloud~!
